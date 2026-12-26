@@ -19,7 +19,7 @@ Network, storage and infrastructure tools, all under Apache 2.0:
 
 | Tool | What it does |
 |---|---|
-| [esxifreemcp](https://github.com/marufyunus/esxifreemcp) | MCP server that lets an AI assistant deploy and manage VMs, disks and networks on a free ESXi host over SSH. |
+| [esxifreemcp](https://github.com/marufyunus/esxifreemcp) | MCP server that lets AI assistants deploy and manage VMs, disks and networks on free ESXi servers. Runs over stdio or HTTPS with bearer tokens. |
 | [bridgewhisper](https://github.com/marufyunus/bridgewhisper) | Makes LACP and LLDP work between VMs on Proxmox VE bridges, automatically. |
 | [quorumfall](https://github.com/marufyunus/quorumfall) | Simulate infrastructure failures before they happen: Proxmox, Ceph, switches and power. |
 | [restorewright](https://github.com/marufyunus/restorewright) | Prove that Proxmox VE backups restore: boot them in isolation, check them, keep the evidence. |
