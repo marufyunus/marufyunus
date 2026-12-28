@@ -8,11 +8,11 @@ By day I design hands-on labs, automation and complex networks. On my own time I
 
 🌐 [imaruf.com](https://imaruf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/marufyunus/)
 
-### ⭐ New: [exposewright](https://github.com/marufyunus/exposewright)
+### ⭐ New: [netquerymcp](https://github.com/marufyunus/netquerymcp)
 
-**See what strangers can really get from your web server, and which setting to change.** It reads your nginx, Apache or IIS setup, tries from outside what a stranger could try, and proves every problem it reports.
+**Your AI agent asks about your network. This answers, with real tests.** An MCP server that checks DNS, DHCP, time, RADIUS, TACACS+, LDAP, Kerberos, SNMP, certificates and more from inside your network, so the agent needs no access and no tools of its own.
 
-[![exposewright finds a database backup and an open login area, and names the line behind each](https://raw.githubusercontent.com/marufyunus/exposewright/main/docs/nginx.svg)](https://github.com/marufyunus/exposewright)
+[![An agent finds out whether RADIUS or Active Directory stops people from logging in](https://raw.githubusercontent.com/marufyunus/netquerymcp/main/docs/demo.svg)](https://github.com/marufyunus/netquerymcp)
 
 ## Open source tools
 
@@ -20,6 +20,7 @@ Network, storage, security and infrastructure tools, all under Apache 2.0:
 
 | Tool | What it does |
 |---|---|
+| [netquerymcp](https://github.com/marufyunus/netquerymcp) | MCP server that lets AI agents test your network services, from DNS and DHCP to RADIUS and Active Directory, and explains what is wrong. |
 | [exposewright](https://github.com/marufyunus/exposewright) | Finds what strangers can get from your nginx, Apache or IIS server, proves it, and names the setting to change. |
 | [probewright](https://github.com/marufyunus/probewright) | Finds out why a connection fails, hangs or loses packets, by watching both ends at once. |
 | [esxifreemcp](https://github.com/marufyunus/esxifreemcp) | MCP server that lets AI assistants deploy and manage VMs, disks and networks on free ESXi servers. Runs over stdio or HTTPS with bearer tokens. |
