@@ -8,18 +8,19 @@ By day I design hands-on labs, automation and complex networks. On my own time I
 
 🌐 [imaruf.com](https://imaruf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/marufyunus/)
 
-### ⭐ New: [probewright](https://github.com/marufyunus/probewright)
+### ⭐ New: [exposewright](https://github.com/marufyunus/exposewright)
 
-**Stop guessing where packets die.** One command watches both ends of a connection, compares what left with what arrived, and names the cause: a firewall on the way back, one bad link in a bundle, an MTU black hole, or a service that is simply not running.
+**See what strangers can really get from your web server, and which setting to change.** It reads your nginx, Apache or IIS setup, tries from outside what a stranger could try, and proves every problem it reports.
 
-[![probewright finds that the answers of a server get lost on the way back](https://raw.githubusercontent.com/marufyunus/probewright/main/docs/return.svg)](https://github.com/marufyunus/probewright)
+[![exposewright finds a database backup and an open login area, and names the line behind each](https://raw.githubusercontent.com/marufyunus/exposewright/main/docs/nginx.svg)](https://github.com/marufyunus/exposewright)
 
 ## Open source tools
 
-Network, storage and infrastructure tools, all under Apache 2.0:
+Network, storage, security and infrastructure tools, all under Apache 2.0:
 
 | Tool | What it does |
 |---|---|
+| [exposewright](https://github.com/marufyunus/exposewright) | Finds what strangers can get from your nginx, Apache or IIS server, proves it, and names the setting to change. |
 | [probewright](https://github.com/marufyunus/probewright) | Finds out why a connection fails, hangs or loses packets, by watching both ends at once. |
 | [esxifreemcp](https://github.com/marufyunus/esxifreemcp) | MCP server that lets AI assistants deploy and manage VMs, disks and networks on free ESXi servers. Runs over stdio or HTTPS with bearer tokens. |
 | [bridgewhisper](https://github.com/marufyunus/bridgewhisper) | Makes LACP and LLDP work between VMs on Proxmox VE bridges, automatically. |
