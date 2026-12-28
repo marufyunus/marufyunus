@@ -8,18 +8,19 @@ By day I design hands-on labs, automation and complex networks. On my own time I
 
 🌐 [imaruf.com](https://imaruf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/marufyunus/)
 
-### ⭐ New: [netquerymcp](https://github.com/marufyunus/netquerymcp)
+### ⭐ New: [breakmytest](https://github.com/marufyunus/breakmytest)
 
-**Your AI agent asks about your network. This answers, with real tests.** An MCP server that checks DNS, DHCP, time, RADIUS, TACACS+, LDAP, Kerberos, SNMP, certificates and more from inside your network, so the agent needs no access and no tools of its own.
+**Your AI agent says it's tested. This proves the test would notice.** It breaks the answers of your software on purpose, and saves a test only if the test catches it. For programs, web APIs, servers and switches, used by AI agents, people and CI.
 
-[![An agent finds out whether RADIUS or Active Directory stops people from logging in](https://raw.githubusercontent.com/marufyunus/netquerymcp/main/docs/demo.svg)](https://github.com/marufyunus/netquerymcp)
+[![Use the software, remember the answer, break the answer. If the test notices, it is saved](https://raw.githubusercontent.com/marufyunus/breakmytest/main/docs/how-it-works.svg)](https://github.com/marufyunus/breakmytest)
 
 ## Open source tools
 
-Network, storage, security and infrastructure tools, all under Apache 2.0:
+Testing, network, storage, security and infrastructure tools, all under Apache 2.0:
 
 | Tool | What it does |
 |---|---|
+| [breakmytest](https://github.com/marufyunus/breakmytest) | Proves that your tests would notice a bug before it saves them. For AI agents over MCP, people and CI. |
 | [netquerymcp](https://github.com/marufyunus/netquerymcp) | MCP server that lets AI agents test your network services, from DNS and DHCP to RADIUS and Active Directory, and explains what is wrong. |
 | [exposewright](https://github.com/marufyunus/exposewright) | Finds what strangers can get from your nginx, Apache or IIS server, proves it, and names the setting to change. |
 | [probewright](https://github.com/marufyunus/probewright) | Finds out why a connection fails, hangs or loses packets, by watching both ends at once. |
